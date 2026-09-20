@@ -1,45 +1,73 @@
-📦 Optimización Logística Farmacéutica con Data Science.
+# 🚚 Optimización de tiempos de entrega en logística farmacéutica  
 
-📑 Planteamiento del problema
+## 📖 Introducción  
+¿Cómo asegurar que los medicamentos lleguen a tiempo a hospitales y farmacias?  
+Este proyecto simula un sistema de pedidos y entregas de medicamentos, aplicando **Machine Learning** para predecir los tiempos de entrega y evaluar costos de transporte. La idea es mostrar cómo los datos pueden ayudar a mejorar la eficiencia en la logística farmacéutica.  
 
-La industria farmacéutica enfrenta retos en la distribución de medicamentos: retrasos, altos costos y riesgo de desabasto. Este proyecto busca aplicar data science para predecir tiempos de entrega y optimizar la logística.
+---
 
-🎯 Hipótesis
+## 📌 Planteamiento del problema  
+La logística en salud es crítica: un retraso en la entrega puede afectar directamente a pacientes. Sin embargo, factores como distancia, cantidad de productos y urgencia influyen en los tiempos y costos. El reto es encontrar un modelo que permita anticipar los tiempos de entrega y optimizar recursos.  
 
-Si analizamos variables como distancia, cantidad y urgencia de pedidos con modelos de machine learning, podremos predecir tiempos de entrega y costos con mayor precisión, mejorando la eficiencia de la cadena de suministro.
+---
 
-🧪 Metodología
-- Generación de datos sintéticos.
-- Exploración de datos (EDA).
-- Preparación de variables predictoras y objetivo.
-- Entrenamiento de modelos (Regresión Lineal, Árbol de Decisión, Random Forest, Gradient Boosting).
-- Evaluación con métricas (MAE, RMSE, R²).
-- Comparación y conclusiones.
-  
-📂 Estructura del proyecto
+## 🎯 Objetivos  
+- **General:** Desarrollar un modelo predictivo para estimar tiempos de entrega en logística farmacéutica.  
+- **Específicos:**  
+  - Generar un dataset sintético de pedidos y entregas.  
+  - Analizar la relación entre distancia, cantidad y urgencia con el tiempo de entrega.  
+  - Entrenar y comparar distintos modelos de Machine Learning.  
+  - Identificar el modelo más adecuado para escenarios simulados.  
 
-├── data/
+---
 
-│   └── logistica_farmaceutica.csv
+## 🧩 Hipótesis  
+1. La distancia y la cantidad de productos son los principales factores que determinan el tiempo de entrega.  
+2. La urgencia del pedido introduce variabilidad adicional en los tiempos.  
+3. Un modelo lineal puede ser suficiente para capturar la relación en escenarios simples, pero modelos más complejos podrían ser necesarios en entornos reales.  
 
+---
 
-├── notebooks/
-│   └── proyecto_logistica.ipynb
+## 📊 Metodología  
+1. **Generación de datos sintéticos:** pedidos, distancias, cantidades, urgencia, tiempos y costos.  
+2. **Exploración de datos:** histogramas y gráficos de dispersión para identificar patrones.  
+3. **Preparación de datos:** separación en variables independientes (features) y dependientes (target).  
+4. **Modelado:** entrenamiento de cuatro modelos distintos:  
+   - Regresión Lineal  
+   - Árbol de Decisión  
+   - Random Forest  
+   - Gradient Boosting  
+5. **Evaluación:** métricas MAE, RMSE y R² para comparar desempeño.  
 
-├── requirements.txt
+---
 
-├── README.md
+## 📓 Resultados  
+- **Regresión Lineal** obtuvo el mejor desempeño (R² ≈ 0.47), mostrando que la relación entre distancia/cantidad y tiempo de entrega es suficientemente lineal en este escenario.  
+- Modelos más complejos como Random Forest y Gradient Boosting no mejoraron significativamente el resultado en este dataset sintético.  
+- La urgencia introdujo variabilidad, pero no fue suficiente para justificar modelos más avanzados en este caso.  
 
+---
 
-⚙️ Explicación del código
-- Importación de librerías: pandas, numpy, matplotlib, seaborn, scikit-learn.
-- Carga de datos: lectura del dataset sintético.
-- EDA: histogramas y gráficos de dispersión.
-- Preparación: división en train/test.
-- Modelado: entrenamiento de 4 algoritmos.
-- Evaluación: cálculo de MAE, RMSE y R².
-- Comparación: tabla y gráfico de desempeño.
+## 🚀 Conclusión  
+El proyecto demuestra que, en escenarios simulados con variables simples, la **Regresión Lineal** es suficiente para predecir tiempos de entrega.  
+Sin embargo, en un entorno real con más factores (clima, tráfico, disponibilidad de vehículos, regulaciones), modelos más complejos como Random Forest o Gradient Boosting podrían capturar mejor la complejidad.  
+Este análisis evidencia cómo la analítica de datos puede ser aplicada en logística farmacéutica para mejorar eficiencia y reducir costos.  
 
-Conclusión: 
+---
 
-La regresión lineal es el modelo más adecuado en este escenario simulado. En entornos reales, con más variables, modelos más complejos podrían capturar mejor la variabilidad.
+## 🚀 Tecnologías utilizadas  
+- Python (pandas, numpy, seaborn, matplotlib, scikit-learn)  
+- Jupyter Notebook (Anaconda)  
+- GitHub (portafolio)  
+
+---
+
+## 📌 Cómo usar  
+1. Clonar este repositorio.  
+2. Abrir el notebook en Jupyter.  
+3. Ejecutar las celdas en orden para reproducir el análisis y comparaciones de modelos.  
+
+---
+
+## ✨ Autor  
+**Roberto González Espinosa de los Monteros**  
